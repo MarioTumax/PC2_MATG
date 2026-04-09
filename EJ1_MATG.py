@@ -1,0 +1,14 @@
+# Mario Tumax
+# Operadores de comparacion
+
+
+# Mario Tumax
+# Edad de dos personas
+edad_juan = 20
+edad_maria = 25
+
+#Comparamos las edades
+print("¿Juan tiene la misma edad que Maria?",edad_maria == edad_juan) #False
+print("¿Juan es menor que Maria?",edad_juan < edad_maria) # True
+
+
